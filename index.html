@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="NOKORIは、現在残高と収支予定から30日後・90日後の未来残高を見える化するアプリです。"
+    />
+    <title>NOKORI | 未来残高を見える化</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="NOKORI ホーム">
+        <img src="./assets/icon.png" alt="" class="brand-icon" />
+        <span>NOKORI</span>
+      </a>
+      <nav class="site-nav" aria-label="主要セクション">
+        <a href="#features">特徴</a>
+        <a href="#calendar">カレンダー</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1>NOKORI</h1>
+          <p class="hero-lead">今いくらあるかではなく、未来にいくら残るか。</p>
+          <p class="hero-text">
+            現在残高、収入予定、支出予定を登録するだけで、30日後・90日後の予想残高を確認できます。
+            銀行連携なしで、これからのお金の見通しをシンプルに整えます。
+          </p>
+          <div class="cta-row">
+            <a class="primary-cta" href="#contact">公開準備中</a>
+            <a class="secondary-cta" href="./privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+
+        <div class="phone-shell" aria-label="NOKORI ホーム画面のイメージ">
+          <div class="phone-screen">
+            <div class="app-top">
+              <span>NOKORI</span>
+              <span>6月</span>
+            </div>
+            <div class="balance-block">
+              <span>現在残高</span>
+              <strong>120,000円</strong>
+            </div>
+            <div class="projection-grid">
+              <div>
+                <span>30日後</span>
+                <strong>249,010円</strong>
+              </div>
+              <div>
+                <span>90日後</span>
+                <strong>426,040円</strong>
+              </div>
+            </div>
+            <div class="chart-card">
+              <div class="chart-line" aria-hidden="true"></div>
+              <div class="chart-points" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="next-expense">
+              <span>次の大型支出</span>
+              <strong>車検 -80,000円</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-heading">
+          <h2>予定から、残高を先に見る。</h2>
+          <p>複雑な分析よりも、毎日見返しやすい見通しを大切にしています。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>30日後・90日後</h3>
+            <p>近い未来の残高をカードで表示。月末や次の支払い前の見通しを確認できます。</p>
+          </article>
+          <article class="feature-card">
+            <h3>繰り返し予定</h3>
+            <p>毎月の給料、サブスク、年払いの支出を登録し、対象期間の回数を反映します。</p>
+          </article>
+          <article class="feature-card">
+            <h3>銀行連携なし</h3>
+            <p>必要な予定だけを手動登録。連携設定なしで、シンプルに使い始められます。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section">
+        <div>
+          <h2>未来残高</h2>
+          <p>
+            現在残高に、これから入る収入と出ていく支出を反映して、未来に残る金額を見える化します。
+          </p>
+        </div>
+        <div class="formula-panel">
+          <span>futureBalance</span>
+          <strong>currentBalance + income - expense</strong>
+          <small>once / monthly / yearly の予定に対応</small>
+        </div>
+      </section>
+
+      <section id="calendar" class="section compact-section">
+        <div class="section-heading">
+          <h2>カレンダーで予定を確認</h2>
+          <p>収入日と支出日を月表示で確認。日付を選ぶと、その日の予定が分かります。</p>
+        </div>
+        <div class="calendar-preview" aria-label="カレンダー表示イメージ">
+          <div class="calendar-header">
+            <span>2026年6月</span>
+            <span>収入 + 支出</span>
+          </div>
+          <div class="calendar-grid">
+            <span>15<i class="expense-dot"></i></span>
+            <span>16</span>
+            <span>17</span>
+            <span>18</span>
+            <span>19</span>
+            <span>20</span>
+            <span>21</span>
+            <span>22</span>
+            <span>23</span>
+            <span>24</span>
+            <span class="selected-day">25<i class="income-dot"></i></span>
+            <span>26</span>
+            <span>27</span>
+            <span>28</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="split-section reverse">
+        <div>
+          <h2>収支管理</h2>
+          <p>
+            収入・支出のタイトル、金額、日付、繰り返し種別を登録。あとから編集・削除できます。
+          </p>
+        </div>
+        <div class="list-preview" aria-label="収支一覧イメージ">
+          <div class="list-row positive">
+            <span>給料</span>
+            <strong>+180,000円</strong>
+          </div>
+          <div class="list-row negative">
+            <span>Netflix</span>
+            <strong>-990円</strong>
+          </div>
+          <div class="list-row negative">
+            <span>旅行</span>
+            <strong>-50,000円</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="section-heading">
+          <h2>FAQ</h2>
+          <p>公開前によく聞かれそうなポイントをまとめています。</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>銀行やクレジットカードと連携しますか？</summary>
+            <p>いいえ。NOKORIは手動登録のシンプルなアプリです。</p>
+          </details>
+          <details>
+            <summary>繰り返し予定は使えますか？</summary>
+            <p>once、monthly、yearly の予定に対応しています。</p>
+          </details>
+          <details>
+            <summary>アカウント削除はできますか？</summary>
+            <p>設定画面から削除を開始できます。削除後の復元はできません。</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <h2>TestFlight公開準備中</h2>
+        <p>
+          公開後、このCTAはTestFlightまたはApp Storeのリンクに差し替えます。
+          お問い合わせ先とサポートURLも公開前に確定します。
+        </p>
+        <a class="primary-cta" href="./support.html">Support</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>NOKORI</span>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./support.html">Support</a>
+    </footer>
+  </body>
+</html>
